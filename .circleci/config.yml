@@ -14,7 +14,7 @@ parameters:
 executors:
   go:
     docker:
-      - image: cimg/go:1.26
+      - image: cimg/go:1.27
   # The VMs have a Docker engine of their own, so published ports are on
   # loopback, as they are for most users.
   machine:
